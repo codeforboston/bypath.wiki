@@ -14,7 +14,11 @@ $ sudo pip3 install Django
 $ cd where/i/put/snowranger
 $ python3 ./src/snowranger/manage.py runserver # or just $ python if you're running 2.7.whatever
 ```
-### Figure out where things are in the project directory...
+
+## Figure out where things are in the project directory...
+The project directory, as is, is a bit of a pedantic mess. Of a total of 112 folders, approximately 2/3 of them are named either snowranger, conditions, or static. 
+
+Here are some of the important ones.
 ```bash
 # The main index.html. 
 # What's rendering when you go to localhost:8000.
