@@ -1,6 +1,6 @@
 ## Git er done!
 We welcome team members ranging the gamut in experience levels, so these instructions will be from the ground up. If this ain't your first repository rodeo, well, then, just go ahead and do your thang! 
-#### Here's I would do it. 
+#### Here's how I would do it. 
 1. Sign in to Github.
 2. Fork the repo - click that little green button! 
 
