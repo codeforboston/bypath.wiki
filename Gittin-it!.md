@@ -11,12 +11,14 @@ Now you've got two references to the same project, one listed under `codeforbost
 You're there? OK. Now, you may be thinking, "Clone! Clones!". And yep, you can do that. If you want, clone away. You won't break anything. But what I'll suggest is to start with a pull. Why? Because it's a little bit more transparent/thorough a way to see what's going on. 
 
 4. Still in your special project directory place? Good. Then we're going to make a git repository of your empty folder and connect it with these two repositories in outer space. 
+
+This'll make that directory you're in officially git-ed... got it? 
 ```
-# This'll make that directory you're in officially git-ed... got it? 
 $ git init 
-# Now you've got to tell git that there are are __remotes__ that you want to this project to talk to. Remotes, with an s. 
-# The first of these remotes is going to be codeforboston/snowranger, the official master plan to rule them all. I use the convention of calling this repository 'upstream'. 
-# The second will be your own copy of it, which is yours. This one I call 'origin'.
+```
+
+Now you've got to tell git that there are are __remotes__ that you want to this project to talk to. Remotes, with an s. The first of these remotes is going to be codeforboston/snowranger, the official master plan to rule them all. I use the convention of calling this repository 'upstream'. The second will be your own copy of it, which is yours. This one I call 'origin'.
+```
 $ git remote add upstream https://github.com/codeforboston/snowranger.git
 $ git remote add origin https://github.com/madgorillascientist/snowranger.git
 ```
@@ -24,35 +26,38 @@ If this didn't work it probably because Github doesn't know that that computer i
 
 Now we're going to actually _get_ the code from the remote repos onto your machine so you can hack away at your leisure. 
 
-```
-# 'git pull' actually does two commands at the same time: 1. 'git fetch', which grabs all the code 
-# that you don't have from the remote repo, and 2. 'git merge', which, well, merges the two together. 
-# Right now, that's going to fetch everything you don't have, which is everything, and merge it into, 
-# well, nothing. Which is OK.  
-$ git pull upstream master
-# And for a little science project, you can run 
-$ git pull origin master # and see what happens.  
-```
+Getting the remote via 'git pull' actually does two commands at the same time: 
 
-Now if you look around your local special project directory, you should have all there is there in working order. 
+1. 'git fetch', which grabs all the code that you don't have from the remote repo, and 
+2. 'git merge', which, well, merges the two together. 
+
+Right now, that's going to fetch everything you don't have, which is everything, and merge it into, well, nothing. Which is OK.  
+```
+$ git pull upstream master
+```
+And for a little science project, you can run `$ git pull origin master` and see what happens.
+
+Now take a peek at your local project directory; you should have it all there in working order. 
 
 Just hold on one minute, hotshot, before you start hacking away. There's just one thing left to do. Branch! A little branching never hurt anyone, and it has saved the lives and destinies of many a soul. 
+
+This'll create a new branch called 'madgorillascientist-exploratory-mission' and put your HEAD on it. What's a HEAD? A HEAD is where your head's at. Where your gitty little eyes are at. 
 ```
-# This'll create a new branch called 'madgorillascientist-exploratory-mission' and put your HEAD on it. 
-# What's a HEAD? A HEAD is where your head's at. Where your gitty little eyes are at. 
 $ git checkout -b madgorillascientist-exploratory-mission
 ```
 
-Alright, type stuff! Make weird improvements! Make a comment on the strange code in front of you. Do it! 
+Alright - go for it! Type stuff! Make weird improvements! Make a comment on the strange code in front of you. Do it! 
 
 Now, just cuz, let's try putting those changes in outer space. 
 
-```
-$ git add . # This adds everything that has been modified to _the stage_, as I call it. Well, to _staging_, as they say. (Note that instead of a '.', which adds everything that has changed, you can instead use 'thatonefile.md' or whatever, and stage on a per-file basis. For now, '.' will be just fine. 
+This adds everything that has been modified to _the stage_, as I call it. Well, to _staging_, as they say. (Note that instead of a '.', which adds everything that has changed, you can instead use 'thatonefile.md' or whatever, and stage on a per-file basis. For now, '.' will be just fine. 
+```shell
+$ git add . 
 $ git commit -m "Arooo000oo0ooooo00oooooo0ooooooooo" # A good first commit message is something we value highly here at Team Codename Snowranger.  
+```
 
-# Alright, you're staged and committed and you've officially dun work on the repo. Outer space time.
-# Push them changes to your 'origin'. This is _your_ outer space version of the repo.
+Alright, you're staged and committed and you've officially dun work on the repo. Outer space time. Push them changes to your 'origin'. This is _your_ outer space version of the repo.
+```
 $ git push origin madgorillascientist-exploratory-mission
 ```
 
