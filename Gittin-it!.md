@@ -70,7 +70,7 @@ So we accept the request. Let's say it's been a particularly busy day and your r
 You've got options my friend. If you're feeling bold (and I often am), and fast (always inclined), then you can run another `$ git pull upstream master`, which'll get and commit all the upstream stuff you don't already have. If you're feeling a little tentative, maybe because you've been working on some _even more_ stuff, then break that `pull` down into littler pieces by running `$ git fetch`, which grabs everything you don't have (remember: it's going to come in from the upstream:master branch and into your local:master branch; not necessarily the branch you're working on) so you can look at it and make sure it doesn't fuck up what you've got going in the meantime - and, if it all checks out and looks like it won't break your junk, then you can `add` it, `commit` it, and finally `merge` it into your branch.  
 
 A la...
-```
+```bash
 # Fetch the big dog.
 $ git fetch upstream master
 # Let's say you're still on branch madgorillascientist-exploratory-mission, for the sake of argument...
