@@ -4,7 +4,7 @@ We welcome team members ranging the gamut in experience levels, so these instruc
 1. Sign in to Github.
 2. Fork the repo - click that little green button! 
 
-Now you've got two references to the same project, one listed under `codeforboston/snowranger`, and a new one that all yours at `madgorillascientist/snowranger`... or whatever your name is. And right now, they're the same. And they're both not on your computer yet. Let's fix that.
+Now you've got two copies of the same project, one listed under `codeforboston/snowranger`, and a new one that's all yours at `madgorillascientist/snowranger`... or whatever your name is. And right now, they're the same. And they're both not on your computer yet. Let's fix that.
 
 3. Go to your Terminal, `cd` and `mkdir` your way to the place where you'd like to keep this project (I keep mine, speaking in absolute terms, at /Users/ia/dev/snowranger.) 
 
