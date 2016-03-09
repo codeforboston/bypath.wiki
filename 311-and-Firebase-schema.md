@@ -1,7 +1,7 @@
 # 311 Complaint Object
 
 Note that `case_title` and `type` will almost always be the same coming from 311. I suggest using both because it could give the *Public Advisory* model an option to use the fields more effectively. 
-```json
+```
 - key: { (-KYEOAL912380KL-J) // <-- Firebase auto-generated via .$add({foo:bar}) or .push({foo:bar})
   case_id: 123352355245, // <case_enquiry_id>
   type: 'Sidewalk Repair (Make Safe)', // <type>
@@ -25,7 +25,7 @@ Note that `case_title` and `type` will almost always be the same coming from 311
 
 # Firebase schema
 
-```json
+```
 master311: {
   $masterKey: { // ie. -KFW9123401LK-WF 
     <311 object as above>...
