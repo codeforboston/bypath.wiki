@@ -2,7 +2,7 @@
 
 Note that `case_title` and `type` will almost always be the same coming from 311. I suggest using both because it could give the *Public Advisory* model an option to use the fields more effectively. 
 ```
-- key: { (-KYEOAL912380KL-J) // <-- Firebase auto-generated via .$add({foo:bar}) or .push({foo:bar})
+$key: {  // <-- Firebase auto-generated via .$add({foo:bar}) or .push({foo:bar}), ie -KYEOAr23i12380KL-JrIT
   case_id: 123352355245, // <case_enquiry_id>
   type: 'Sidewalk Repair (Make Safe)', // <type>
   case_title: 'Sidewalk Repair (Make Safe)', // <case_title>
@@ -27,7 +27,7 @@ Note that `case_title` and `type` will almost always be the same coming from 311
 
 ```
 master311: {
-  $masterKey: { // ie. -KFW9123401LK-WF 
+  $masterKey: {
     <311 object as above>...
   }
 }
