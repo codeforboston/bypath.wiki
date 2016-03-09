@@ -1,6 +1,10 @@
-# 311 Complaint Object
+# Complaint Object
+Schema should be interchangeable between 311 data and user-generated PublicAdvisory data. 
 
-Note that `case_title` and `type` will almost always be the same coming from 311. I suggest using both because it could give the *Public Advisory* model an option to use the fields more effectively. 
+Coming from 311...
+ - `case_title` and `type` will almost always be the same 
+ - `image` will be blank
+
 ```
 $key: {  // <-- Firebase auto-generated via .$add({foo:bar}) or .push({foo:bar}), ie -KYEOAr23i12380KL-JrIT
   case_id: 123352355245, // <case_enquiry_id>
