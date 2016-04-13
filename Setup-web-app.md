@@ -1,3 +1,5 @@
+# OUTDATED. Don't do it. 
+
 ## Install Python dependencies
 ```
 $ pip install -r requirements.txt # or pip3, whatever you're rockin
