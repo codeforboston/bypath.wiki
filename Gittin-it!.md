@@ -1,5 +1,9 @@
 ## Git er done!
 We welcome team members ranging the gamut in experience levels, so these instructions will be from the ground up. If this ain't your first repository rodeo, well, then, just go ahead and do your thang! 
+
+> If you'd like to read all about how a real professional (@mdo) does his Git-flow, look no further than [here](http://markdotto.com/2014/05/02/some-github-flow/). 
+
+
 #### Here's how I would do it. 
 1. Sign in to Github.
 2. Fork the repo - click that little green button! 
