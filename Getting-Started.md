@@ -9,9 +9,9 @@ If you haven't already, check out the Git guides and general Source Control sect
 1. Sign in to Github.
 2. Fork the repo - click that little green button! 
 
-Now you've got two copies of the same project, one listed under `codeforboston/snowranger`, and a new one that's all yours at `madgorillascientist/snowranger`... or whatever your name is. And right now, they're the same. And they're both not on your computer yet. Let's fix that.
+Now you've got two copies of the same project, one listed under `codeforboston/bypath`, and a new one that's all yours at `madgorillascientist/bypath`... or whatever your name is. And right now, they're the same. And they're both not on your computer yet. Let's fix that.
 
-3. Go to your Terminal, `cd` and `mkdir` your way to the place where you'd like to keep this project (I keep mine, speaking in absolute terms, at /Users/ia/dev/snowranger.) 
+3. Go to your Terminal, `cd` and `mkdir` your way to the place where you'd like to keep this project (I keep mine, speaking in absolute terms, at /Users/ia/dev/bypath.) 
 
 You're there? OK. Now, you may be thinking, "Clone! Clones!". And yep, you can do that. If you want, clone away. You won't break anything. But what I'll suggest is to start with a pull. Why? Because it's a little bit more transparent/thorough a way to see what's going on. 
 
@@ -22,10 +22,10 @@ This'll make that directory you're in officially git-ed... got it?
 $ git init 
 ```
 
-Now you've got to tell git that there are are __remotes__ that you want to this project to talk to. Remotes, with an s. The first of these remotes is going to be codeforboston/snowranger, the official master plan to rule them all. I use the convention of calling this repository 'upstream'. The second will be your own copy of it, which is yours. This one I call 'origin'.
+Now you've got to tell git that there are are __remotes__ that you want to this project to talk to. Remotes, with an s. The first of these remotes is going to be codeforboston/bypath, the official master plan to rule them all. I use the convention of calling this repository 'upstream'. The second will be your own copy of it, which is yours. This one I call 'origin'.
 ```
-$ git remote add upstream https://github.com/codeforboston/snowranger.git
-$ git remote add origin https://github.com/madgorillascientist/snowranger.git
+$ git remote add upstream https://github.com/codeforboston/bypath.git
+$ git remote add origin https://github.com/madgorillascientist/bypath.git
 ```
 If this didn't work it probably because Github doesn't know that that computer is yours. You'll want to do some googling about adding a public key to your Github profile. If it DID work, awesome. Onwards. 
 
@@ -58,7 +58,7 @@ Now, just cuz, let's try putting those changes in outer space.
 This adds everything that has been modified to _the stage_, as I call it. Well, to _staging_, as they say. (Note that instead of a '.', which adds everything that has changed, you can instead use 'thatonefile.md' or whatever, and stage on a per-file basis. For now, '.' will be just fine. 
 ```shell
 $ git add . 
-$ git commit -m "Arooo000oo0ooooo00oooooo0ooooooooo" # A good first commit message is something we value highly here at Team Codename Snowranger.  
+$ git commit -m "Arooo000oo0ooooo00oooooo0ooooooooo" # A good first commit message is something we value highly here at ByPath.  
 ```
 
 Alright, you're staged and committed and you've officially dun work on the repo. Outer space time. Push them changes to your 'origin'. This is _your_ outer space version of the repo.
@@ -66,7 +66,7 @@ Alright, you're staged and committed and you've officially dun work on the repo.
 $ git push origin madgorillascientist-exploratory-mission
 ```
 
-Now, your remote (aka madgoriallascientist/snowranger aka origin) is different than the main remote (aka codeforboston/snowranger aka upstream). Because I'm sure that whatever changes you made are fully awesome, it's time to incorporate those changes into the big dog. 
+Now, your remote (aka madgoriallascientist/bypath aka origin) is different than the main remote (aka codeforboston/bypath aka upstream). Because I'm sure that whatever changes you made are fully awesome, it's time to incorporate those changes into the big dog. 
 
 Another little green button! This time it's 'Pull Request' we're after. This is going to ask the big dog if he'd like to incorporate your changes. Click it! Ask him! He loves attention. What's gonna happen is I - me - and the other admins of the big dog are gonna see a little blue dot pop up telling us that we have a notification about a pull request. We're gonna look at, discuss amongst ourselves, confer, check the gallup polls, and then if your comment is up to snuff and fully qualified awesome (odds are on your side, kid), then we're gonna accept and merge the request and you're in! It's live! It happened! 
 
