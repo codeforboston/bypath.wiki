@@ -6,7 +6,7 @@ Welcome to the ByPath project wiki! Please check out the FAQ below - these are q
 
 * _What's your end goal / objective?_
 
- * Ultimately, we want to make navigation and routing in cities easier and predictable - that includes acute weather incidents, disasters, and everyday use for pedestrians with lower mobility. ByPath is very much a work in progress - we're honestly just getting started! The direction of the application is still something widely discussed every week and is open to change and new ideas.
+ * Ultimately, we want to make navigation and routing in cities easier and predictable - robustness to acute weather incidents, disasters, and everyday obstructions for pedestrians with lower mobility. ByPath is very much a work in progress - we're honestly just getting started! The direction of the application is still something widely discussed every week and is open to change and new ideas.
 
 * _Can I contribute to the ByPath project?_
 
